@@ -5,7 +5,7 @@ from werkzeug.utils import secure_filename
 
 app = Flask(__name__)
 app.secret_key = os.environ.get("SECRET_KEY", "boussaid-demo-secret-change-me")
-ADMIN_PASSWORD = os.environ.get("ADMIN_PASSWORD", "Boussaid123")
+ADMIN_PASSWORD = os.environ.get("ADMIN_PASSWORD", "Yasou796501")
 DATA_FILE = "products.json"
 UPLOAD_FOLDER = os.path.join("static", "uploads")
 os.makedirs(UPLOAD_FOLDER, exist_ok=True)
