@@ -5,7 +5,7 @@ from werkzeug.utils import secure_filename
 
 app = Flask(__name__)
 app.secret_key = os.environ.get("SECRET_KEY", "boussaid-demo-secret-change-me")
-ADMIN_PASSWORD = os.environ.get("ADMIN_PASSWORD", "Yasou796501")
+ADMIN_PASSWORD = os.environ.get("ADMIN_PASSWORD", "Boussaid123")
 DATA_FILE = "products.json"
 UPLOAD_FOLDER = os.path.join("static", "uploads")
 os.makedirs(UPLOAD_FOLDER, exist_ok=True)
@@ -57,7 +57,7 @@ label{display:block;margin-top:8px} .price{font-weight:bold;color:#70264d}
 small{color:#666}.danger{background:#a32135}.notice{background:#fff3cd;padding:10px;border-radius:8px}
 </style></head><body><header><h1>متجر بوسعيد</h1><p>أهلاً بكم في متجرنا</p></header>
 <nav><a href="/">الرئيسية</a><a href="/admin">لوحة التحكم</a></nav>
-<main>{% with messages=get_flashed_messages() %}{% for m in messages %}<p class="notice">{{m}}</p>{% endfor %}{% endwith %}{% block content %}{% endblock %}</main></body></html>
+<main>{% with messages=get_flashed_messages() %}{% for m in messages %}<p class="notice">{{m}}</p>{% endfor %}{% endwith %}</main></body></html>
 """
 
 @app.route("/")
